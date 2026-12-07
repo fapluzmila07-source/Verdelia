@@ -1,23 +1,10 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
-});
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
+import {createFileRoute,Link} from '@tanstack/react-router';
+import {queryOptions,useSuspenseQuery} from '@tanstack/react-query';
+import {ArrowUpRight,ArrowRight,Leaf,Sprout,Handshake,Sun} from 'lucide-react';
+import grove from '@/assets/olive-grove.jpg.asset.json';
+import {getProducts} from '@/lib/shopify';
+import {pageHead} from '@/lib/meta';
+import {ProductCard} from '@/components/product-card';
+const productsQuery=queryOptions({queryKey:['products'],queryFn:getProducts,staleTime:30000});
+export const Route=createFileRoute('/')({head:()=>pageHead('El sabor de una tierra viva','Almendras, pistachos y aceite de oliva. Conoce VERDELIA y una forma más cercana de disfrutar el campo.'),loader:({context})=>context.queryClient.ensureQueryData(productsQuery),errorComponent:()=> <div className="page-content"><h1>Estamos preparando la tienda</h1><p>No hemos podido cargar el catálogo. Vuelve a intentarlo.</p></div>,notFoundComponent:()=> <p>Contenido no encontrado.</p>,component:Home});
+function Home(){const {data:products}=useSuspenseQuery(productsQuery);return <main><section className="home-hero"><img className="hero-image" src={grove.url} alt="Olivar con cubierta vegetal al atardecer" width={1792} height={1008} fetchPriority="high"/><div className="hero-shade"/><div className="hero-content"><div className="eyebrow light"><span/> DE NUESTRA TIERRA A TU MESA</div><h1>El sabor de una<br/>tierra <em>viva.</em></h1><p>Almendras, pistachos y aceite de oliva.<br/>Lo bueno nace de cuidar lo esencial.</p><Link className="button hero-button" to="/productos">Descubre nuestros productos <ArrowUpRight size={17}/></Link><div className="hero-small"><Leaf size={15}/>Naturaleza, origen y cercanía</div></div><div className="hero-bottom"><span>CULTIVAMOS CON RESPETO. COMPARTIMOS CON ORGULLO.</span><span>Desliza para descubrir ↓</span></div></section><section className="intro-section"><span className="eyebrow">SOMOS VERDELIA</span><h2>Lo que cuida la tierra,<br/><em>también cuida de ti.</em></h2><div><p>Creemos en una forma de cultivar que escucha a la naturaleza. En el valor de las cosas bien hechas, en el trabajo del pequeño agricultor y en acercarte productos con una historia que merece ser compartida.</p><Link className="text-link" to="/filosofia">Conoce nuestra filosofía <ArrowUpRight size={16}/></Link></div></section><section className="home-products"><div className="section-heading"><div><span className="eyebrow">SENCILLOS. AUTÉNTICOS. NUESTROS.</span><h2>El campo en tu despensa.</h2></div><Link to="/productos" className="text-link">Ver todos los productos <ArrowRight size={16}/></Link></div><div className="product-grid">{products.map(product=><ProductCard compact product={product} key={product.id}/>)}</div><p className="catalog-note">Diseños de packaging de VERDELIA. Disponibilidad sujeta a existencias confirmadas.</p></section><section className="roots-section"><div className="roots-photo"><img src={grove.url} alt="Vegetación natural entre los olivos" width={1792} height={1008} loading="lazy"/><span>Una tierra viva.<br/>Un futuro compartido.</span></div><div className="roots-copy"><span className="eyebrow">NUESTRAS RAÍCES</span><h2>No solo cultivamos.<br/><em>Cuidamos.</em></h2><p>Todo empieza bajo nuestros pies. Proteger el suelo, favorecer la biodiversidad y respetar los ritmos del campo es nuestra manera de mirar al futuro.</p><div className="roots-values"><div><Sprout/><span><strong>Agricultura regenerativa</strong>La salud del suelo, en el centro.</span></div><div><Leaf/><span><strong>Cubierta vegetal</strong>Una protección natural para la tierra.</span></div><div><Handshake/><span><strong>Pequeños agricultores</strong>Personas, no solo productos.</span></div></div><Link to="/agricultura-regenerativa" className="text-link">Descubre cómo cuidamos la tierra <ArrowUpRight size={16}/></Link></div></section><section className="closing-section"><Sun size={30}/><span className="eyebrow">DEL ORIGEN, SIN RODEOS</span><h2>Más cerca del campo.<br/>Más cerca de lo bueno.</h2><p>Una compra consciente empieza por saber de dónde viene lo que eliges.</p><Link to="/productos" className="button">Lleva Verdelia a tu mesa <ArrowUpRight size={16}/></Link></section></main>;}
