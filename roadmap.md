@@ -1,5 +1,9 @@
 # VERDELIA — plan de trabajo
 
+## Gestión y pagos
+- [x] Aclarar que la gestión de 1 € está incluida en el envío; comprobado el total del carrito y cinco pruebas de tarifas.
+- [ ] Activar y validar tarjeta de débito y Bizum: espera la configuración y verificación de Shopify Payments por la propietaria.
+
 ## Corrección actual de navegación
 - [x] Crear las once páginas públicas enlazadas que faltaban, manteniendo precios y existencias sin cambios.
 - [x] Comprobar tipos, las doce pruebas de rutas y navegación en la vista previa de escritorio y móvil.
