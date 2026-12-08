@@ -10,8 +10,19 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AgriculturaRegenerativaRouteImport } from './routes/agricultura-regenerativa'
+import { Route as AvisoLegalRouteImport } from './routes/aviso-legal'
 import { Route as CarritoRouteImport } from './routes/carrito'
+import { Route as CondicionesCompraRouteImport } from './routes/condiciones-compra'
+import { Route as ContactoRouteImport } from './routes/contacto'
+import { Route as CookiesRouteImport } from './routes/cookies'
+import { Route as CubiertaVegetalRouteImport } from './routes/cubierta-vegetal'
+import { Route as EnviosRouteImport } from './routes/envios'
+import { Route as FilosofiaRouteImport } from './routes/filosofia'
+import { Route as PequenoAgricultorRouteImport } from './routes/pequeno-agricultor'
+import { Route as PrivacidadRouteImport } from './routes/privacidad'
 import { Route as ProductosRouteImport } from './routes/productos'
+import { Route as SaludYBienestarRouteImport } from './routes/salud-y-bienestar'
 import { Route as ProductoHandleRouteImport } from './routes/producto.$handle'
 
 const IndexRoute = IndexRouteImport.update({
@@ -19,14 +30,69 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AgriculturaRegenerativaRoute = AgriculturaRegenerativaRouteImport.update({
+  id: '/agricultura-regenerativa',
+  path: '/agricultura-regenerativa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AvisoLegalRoute = AvisoLegalRouteImport.update({
+  id: '/aviso-legal',
+  path: '/aviso-legal',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CarritoRoute = CarritoRouteImport.update({
   id: '/carrito',
   path: '/carrito',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CondicionesCompraRoute = CondicionesCompraRouteImport.update({
+  id: '/condiciones-compra',
+  path: '/condiciones-compra',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactoRoute = ContactoRouteImport.update({
+  id: '/contacto',
+  path: '/contacto',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CookiesRoute = CookiesRouteImport.update({
+  id: '/cookies',
+  path: '/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CubiertaVegetalRoute = CubiertaVegetalRouteImport.update({
+  id: '/cubierta-vegetal',
+  path: '/cubierta-vegetal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnviosRoute = EnviosRouteImport.update({
+  id: '/envios',
+  path: '/envios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FilosofiaRoute = FilosofiaRouteImport.update({
+  id: '/filosofia',
+  path: '/filosofia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PequenoAgricultorRoute = PequenoAgricultorRouteImport.update({
+  id: '/pequeno-agricultor',
+  path: '/pequeno-agricultor',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacidadRoute = PrivacidadRouteImport.update({
+  id: '/privacidad',
+  path: '/privacidad',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProductosRoute = ProductosRouteImport.update({
   id: '/productos',
   path: '/productos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SaludYBienestarRoute = SaludYBienestarRouteImport.update({
+  id: '/salud-y-bienestar',
+  path: '/salud-y-bienestar',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProductoHandleRoute = ProductoHandleRouteImport.update({
@@ -37,35 +103,125 @@ const ProductoHandleRoute = ProductoHandleRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/agricultura-regenerativa': typeof AgriculturaRegenerativaRoute
+  '/aviso-legal': typeof AvisoLegalRoute
   '/carrito': typeof CarritoRoute
+  '/condiciones-compra': typeof CondicionesCompraRoute
+  '/contacto': typeof ContactoRoute
+  '/cookies': typeof CookiesRoute
+  '/cubierta-vegetal': typeof CubiertaVegetalRoute
+  '/envios': typeof EnviosRoute
+  '/filosofia': typeof FilosofiaRoute
+  '/pequeno-agricultor': typeof PequenoAgricultorRoute
+  '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
+  '/salud-y-bienestar': typeof SaludYBienestarRoute
   '/producto/$handle': typeof ProductoHandleRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/agricultura-regenerativa': typeof AgriculturaRegenerativaRoute
+  '/aviso-legal': typeof AvisoLegalRoute
   '/carrito': typeof CarritoRoute
+  '/condiciones-compra': typeof CondicionesCompraRoute
+  '/contacto': typeof ContactoRoute
+  '/cookies': typeof CookiesRoute
+  '/cubierta-vegetal': typeof CubiertaVegetalRoute
+  '/envios': typeof EnviosRoute
+  '/filosofia': typeof FilosofiaRoute
+  '/pequeno-agricultor': typeof PequenoAgricultorRoute
+  '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
+  '/salud-y-bienestar': typeof SaludYBienestarRoute
   '/producto/$handle': typeof ProductoHandleRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/agricultura-regenerativa': typeof AgriculturaRegenerativaRoute
+  '/aviso-legal': typeof AvisoLegalRoute
   '/carrito': typeof CarritoRoute
+  '/condiciones-compra': typeof CondicionesCompraRoute
+  '/contacto': typeof ContactoRoute
+  '/cookies': typeof CookiesRoute
+  '/cubierta-vegetal': typeof CubiertaVegetalRoute
+  '/envios': typeof EnviosRoute
+  '/filosofia': typeof FilosofiaRoute
+  '/pequeno-agricultor': typeof PequenoAgricultorRoute
+  '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
+  '/salud-y-bienestar': typeof SaludYBienestarRoute
   '/producto/$handle': typeof ProductoHandleRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/carrito' | '/productos' | '/producto/$handle'
+  fullPaths:
+    | '/'
+    | '/agricultura-regenerativa'
+    | '/aviso-legal'
+    | '/carrito'
+    | '/condiciones-compra'
+    | '/contacto'
+    | '/cookies'
+    | '/cubierta-vegetal'
+    | '/envios'
+    | '/filosofia'
+    | '/pequeno-agricultor'
+    | '/privacidad'
+    | '/productos'
+    | '/salud-y-bienestar'
+    | '/producto/$handle'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/carrito' | '/productos' | '/producto/$handle'
-  id: '__root__' | '/' | '/carrito' | '/productos' | '/producto/$handle'
+  to:
+    | '/'
+    | '/agricultura-regenerativa'
+    | '/aviso-legal'
+    | '/carrito'
+    | '/condiciones-compra'
+    | '/contacto'
+    | '/cookies'
+    | '/cubierta-vegetal'
+    | '/envios'
+    | '/filosofia'
+    | '/pequeno-agricultor'
+    | '/privacidad'
+    | '/productos'
+    | '/salud-y-bienestar'
+    | '/producto/$handle'
+  id:
+    | '__root__'
+    | '/'
+    | '/agricultura-regenerativa'
+    | '/aviso-legal'
+    | '/carrito'
+    | '/condiciones-compra'
+    | '/contacto'
+    | '/cookies'
+    | '/cubierta-vegetal'
+    | '/envios'
+    | '/filosofia'
+    | '/pequeno-agricultor'
+    | '/privacidad'
+    | '/productos'
+    | '/salud-y-bienestar'
+    | '/producto/$handle'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AgriculturaRegenerativaRoute: typeof AgriculturaRegenerativaRoute
+  AvisoLegalRoute: typeof AvisoLegalRoute
   CarritoRoute: typeof CarritoRoute
+  CondicionesCompraRoute: typeof CondicionesCompraRoute
+  ContactoRoute: typeof ContactoRoute
+  CookiesRoute: typeof CookiesRoute
+  CubiertaVegetalRoute: typeof CubiertaVegetalRoute
+  EnviosRoute: typeof EnviosRoute
+  FilosofiaRoute: typeof FilosofiaRoute
+  PequenoAgricultorRoute: typeof PequenoAgricultorRoute
+  PrivacidadRoute: typeof PrivacidadRoute
   ProductosRoute: typeof ProductosRoute
+  SaludYBienestarRoute: typeof SaludYBienestarRoute
   ProductoHandleRoute: typeof ProductoHandleRoute
 }
 
@@ -78,6 +234,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/agricultura-regenerativa': {
+      id: '/agricultura-regenerativa'
+      path: '/agricultura-regenerativa'
+      fullPath: '/agricultura-regenerativa'
+      preLoaderRoute: typeof AgriculturaRegenerativaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/aviso-legal': {
+      id: '/aviso-legal'
+      path: '/aviso-legal'
+      fullPath: '/aviso-legal'
+      preLoaderRoute: typeof AvisoLegalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/carrito': {
       id: '/carrito'
       path: '/carrito'
@@ -85,11 +255,74 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CarritoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/condiciones-compra': {
+      id: '/condiciones-compra'
+      path: '/condiciones-compra'
+      fullPath: '/condiciones-compra'
+      preLoaderRoute: typeof CondicionesCompraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contacto': {
+      id: '/contacto'
+      path: '/contacto'
+      fullPath: '/contacto'
+      preLoaderRoute: typeof ContactoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cookies': {
+      id: '/cookies'
+      path: '/cookies'
+      fullPath: '/cookies'
+      preLoaderRoute: typeof CookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cubierta-vegetal': {
+      id: '/cubierta-vegetal'
+      path: '/cubierta-vegetal'
+      fullPath: '/cubierta-vegetal'
+      preLoaderRoute: typeof CubiertaVegetalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/envios': {
+      id: '/envios'
+      path: '/envios'
+      fullPath: '/envios'
+      preLoaderRoute: typeof EnviosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/filosofia': {
+      id: '/filosofia'
+      path: '/filosofia'
+      fullPath: '/filosofia'
+      preLoaderRoute: typeof FilosofiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pequeno-agricultor': {
+      id: '/pequeno-agricultor'
+      path: '/pequeno-agricultor'
+      fullPath: '/pequeno-agricultor'
+      preLoaderRoute: typeof PequenoAgricultorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacidad': {
+      id: '/privacidad'
+      path: '/privacidad'
+      fullPath: '/privacidad'
+      preLoaderRoute: typeof PrivacidadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/productos': {
       id: '/productos'
       path: '/productos'
       fullPath: '/productos'
       preLoaderRoute: typeof ProductosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salud-y-bienestar': {
+      id: '/salud-y-bienestar'
+      path: '/salud-y-bienestar'
+      fullPath: '/salud-y-bienestar'
+      preLoaderRoute: typeof SaludYBienestarRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/producto/$handle': {
@@ -104,8 +337,19 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AgriculturaRegenerativaRoute: AgriculturaRegenerativaRoute,
+  AvisoLegalRoute: AvisoLegalRoute,
   CarritoRoute: CarritoRoute,
+  CondicionesCompraRoute: CondicionesCompraRoute,
+  ContactoRoute: ContactoRoute,
+  CookiesRoute: CookiesRoute,
+  CubiertaVegetalRoute: CubiertaVegetalRoute,
+  EnviosRoute: EnviosRoute,
+  FilosofiaRoute: FilosofiaRoute,
+  PequenoAgricultorRoute: PequenoAgricultorRoute,
+  PrivacidadRoute: PrivacidadRoute,
   ProductosRoute: ProductosRoute,
+  SaludYBienestarRoute: SaludYBienestarRoute,
   ProductoHandleRoute: ProductoHandleRoute,
 }
 export const routeTree = rootRouteImport

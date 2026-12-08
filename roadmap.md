@@ -1,5 +1,12 @@
 # VERDELIA — plan de trabajo
 
+## Corrección actual de navegación
+- [x] Crear las once páginas públicas enlazadas que faltaban, manteniendo precios y existencias sin cambios.
+- [x] Comprobar tipos, las doce pruebas de rutas y navegación en la vista previa de escritorio y móvil.
+- [ ] Revisión legal definitiva: espera datos registrales y validación de tratamientos y condiciones comerciales.
+
+## Solicitud anterior (fuera de esta corrección)
+
 - [x] Confirmar marca visible: VERDELIA.
 - [x] Activar Lovable Cloud.
 - [x] Crear tienda Shopify de desarrollo.

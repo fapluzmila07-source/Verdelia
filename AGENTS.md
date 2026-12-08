@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Public navigation destinations have individual route files; share only presentation in `src/components/information-page.tsx` so TanStack can generate typed links without casts.

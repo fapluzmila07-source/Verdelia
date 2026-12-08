@@ -1,0 +1,8 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { InformationPage } from '@/components/information-page';
+import { pageHead } from '@/lib/meta';
+
+export const Route = createFileRoute('/privacidad')({ head: () => pageHead('Privacidad', 'Información de contacto para consultas sobre privacidad en VERDELIA.'), component: Privacy });
+function Privacy() {
+  return <InformationPage title="Privacidad" intro="Tu privacidad también importa."><h2>Responsable</h2><p>VERDELIA S.L., CIF B80984040, con domicilio en Calle del Trigo, 32, 28914 Leganés, Madrid. Para consultas sobre tus datos personales, escribe a <a href="mailto:verdelia@verdelia.es">verdelia@verdelia.es</a>.</p><h2>Consultas por correo</h2><p>Si nos escribes, utilizaremos los datos que nos facilites para atender tu consulta. No incluyas información sensible que no sea necesaria para resolverla.</p><h2>Tus derechos</h2><p>Puedes contactar con nosotros para solicitar el acceso, rectificación o supresión de tus datos, así como ejercer los demás derechos que correspondan según la normativa aplicable. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos.</p><p className="pending-note">Información provisional. Antes de publicar la política definitiva, deben verificarse y documentarse los tratamientos, las bases jurídicas, los plazos de conservación, los proveedores y las posibles transferencias internacionales.</p></InformationPage>;
+}

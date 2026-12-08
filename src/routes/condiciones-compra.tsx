@@ -1,0 +1,8 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { InformationPage } from '@/components/information-page';
+import { pageHead } from '@/lib/meta';
+
+export const Route = createFileRoute('/condiciones-compra')({ head: () => pageHead('Condiciones de compra', 'Información sobre productos, disponibilidad, envíos y consultas de compra en VERDELIA.'), component: PurchaseTerms });
+function PurchaseTerms() {
+  return <InformationPage title="Condiciones de compra" intro="Información clara para elegir con tranquilidad."><h2>Vendedor</h2><p>VERDELIA S.L., CIF B80984040. Calle del Trigo, 32, 28914 Leganés, Madrid. Contacto: <a href="mailto:verdelia@verdelia.es">verdelia@verdelia.es</a>.</p><h2>Productos y disponibilidad</h2><p>Consulta el formato, el precio y la disponibilidad que se muestran en cada producto antes de añadirlo al carrito. La disponibilidad está sujeta a existencias confirmadas.</p><h2>Envíos</h2><p>Península: 3,95 €, con entrega prevista en 2–4 días laborables y envío gratuito para pedidos superiores a 40 €. Baleares: 5,95 €. Canarias, Ceuta y Melilla: 8,95 €.</p><h2>Consultas sobre tu compra</h2><p>Para incidencias, cancelaciones, devoluciones o consultas sobre el derecho de desistimiento, escribe a verdelia@verdelia.es e indica la referencia del pedido.</p><p className="pending-note">Condiciones provisionales pendientes de revisión antes de habilitar ventas: deben completarse el proceso de contratación, los medios de pago, la información fiscal y el procedimiento de desistimiento, devoluciones y reclamaciones conforme a la normativa aplicable.</p></InformationPage>;
+}
