@@ -3,9 +3,9 @@
 ## Nuevo formato y publicación
 - [x] Crear almendras de 500 g a 5 € y asignar 15 unidades en Shopify.
 - [x] Comprobar el nuevo formato de 500 g en la tienda y en el carrito.
-- [ ] Quitar el peso impreso de las imágenes de almendras, pistachos y aceite, y actualizarlas en Shopify.
-- [ ] Actualizar la descripción de almendras para mencionar 400 g y 500 g.
-- [ ] Publicar la web actualizada.
+- [x] Quitar el peso impreso de las imágenes de almendras, pistachos y aceite, y actualizarlas en Shopify.
+- [x] Actualizar la descripción de almendras para mencionar 400 g y 500 g.
+- [x] Solicitar la publicación de la web actualizada.
 
 ## Gestión y pagos
 - [x] Aclarar que la gestión de 1 € está incluida en el envío; comprobado el total del carrito y cinco pruebas de tarifas.
