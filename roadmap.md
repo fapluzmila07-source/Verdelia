@@ -1,5 +1,9 @@
 # VERDELIA — plan de trabajo
 
+## Nuevo formato y publicación
+- [x] Crear almendras de 500 g a 5 € y asignar 15 unidades en Shopify.
+- [ ] Comprobar el nuevo formato en la tienda y publicar la web actualizada.
+
 ## Gestión y pagos
 - [x] Aclarar que la gestión de 1 € está incluida en el envío; comprobado el total del carrito y cinco pruebas de tarifas.
 - [ ] Activar y validar tarjeta de débito y Bizum: espera la configuración y verificación de Shopify Payments por la propietaria.
