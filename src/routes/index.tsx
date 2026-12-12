@@ -2,7 +2,7 @@ import {createFileRoute,Link} from '@tanstack/react-router';
 import {queryOptions,useSuspenseQuery} from '@tanstack/react-query';
 import {ArrowUpRight,ArrowRight,Leaf,Sprout,Handshake,Sun} from 'lucide-react';
 import grove from '@/assets/olive-grove.jpg.asset.json';
-import {getProducts} from '@/lib/shopify';
+import {getProducts} from '@/lib/catalog';
 import {pageHead} from '@/lib/meta';
 import {ProductCard} from '@/components/product-card';
 const productsQuery=queryOptions({queryKey:['products'],queryFn:getProducts,staleTime:30000});

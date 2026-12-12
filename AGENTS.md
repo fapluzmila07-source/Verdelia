@@ -30,3 +30,9 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Public navigation destinations have individual route files; share only presentation in `src/components/information-page.tsx` so TanStack can generate typed links without casts.
+
+- The public WhatsApp catalog lives in src/lib/catalog.ts with CDN asset pointers; never call Shopify or offer browser checkout, since orders are handled through manual WhatsApp links.
+- Render supplied legal copy as plain text blocks from src/lib/legal-document.ts; keep the confirmed legal identity separate from the storefront brand.
+
+- CustomerAuth owns the single root auth subscription; customer profile reads and updates use the existing owner-only profiles policies, never editable metadata for roles.
+- Customer registration uses real email credentials with confirmation and optional display_name; never auto-confirm or grant admin roles during public signup.

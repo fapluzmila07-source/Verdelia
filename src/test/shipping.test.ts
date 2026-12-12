@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { shipping } from '@/lib/shopify';
+import { shipping } from '@/lib/catalog';
 
 describe('Shipping includes management without an additional charge', () => {
   it('keeps the Peninsula charge at 3.95 EUR including management', () => {

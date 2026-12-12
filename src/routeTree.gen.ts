@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AccesoUsuariosRouteImport } from './routes/acceso-usuarios'
 import { Route as AgriculturaRegenerativaRouteImport } from './routes/agricultura-regenerativa'
 import { Route as AvisoLegalRouteImport } from './routes/aviso-legal'
 import { Route as CarritoRouteImport } from './routes/carrito'
@@ -22,12 +23,19 @@ import { Route as FilosofiaRouteImport } from './routes/filosofia'
 import { Route as PequenoAgricultorRouteImport } from './routes/pequeno-agricultor'
 import { Route as PrivacidadRouteImport } from './routes/privacidad'
 import { Route as ProductosRouteImport } from './routes/productos'
+import { Route as RecuperarContrasenaRouteImport } from './routes/recuperar-contrasena'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as SaludYBienestarRouteImport } from './routes/salud-y-bienestar'
 import { Route as ProductoHandleRouteImport } from './routes/producto.$handle'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccesoUsuariosRoute = AccesoUsuariosRouteImport.update({
+  id: '/acceso-usuarios',
+  path: '/acceso-usuarios',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AgriculturaRegenerativaRoute = AgriculturaRegenerativaRouteImport.update({
@@ -90,6 +98,16 @@ const ProductosRoute = ProductosRouteImport.update({
   path: '/productos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RecuperarContrasenaRoute = RecuperarContrasenaRouteImport.update({
+  id: '/recuperar-contrasena',
+  path: '/recuperar-contrasena',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SaludYBienestarRoute = SaludYBienestarRouteImport.update({
   id: '/salud-y-bienestar',
   path: '/salud-y-bienestar',
@@ -103,6 +121,7 @@ const ProductoHandleRoute = ProductoHandleRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/acceso-usuarios': typeof AccesoUsuariosRoute
   '/agricultura-regenerativa': typeof AgriculturaRegenerativaRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/carrito': typeof CarritoRoute
@@ -115,11 +134,14 @@ export interface FileRoutesByFullPath {
   '/pequeno-agricultor': typeof PequenoAgricultorRoute
   '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
+  '/recuperar-contrasena': typeof RecuperarContrasenaRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/salud-y-bienestar': typeof SaludYBienestarRoute
   '/producto/$handle': typeof ProductoHandleRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/acceso-usuarios': typeof AccesoUsuariosRoute
   '/agricultura-regenerativa': typeof AgriculturaRegenerativaRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/carrito': typeof CarritoRoute
@@ -132,12 +154,15 @@ export interface FileRoutesByTo {
   '/pequeno-agricultor': typeof PequenoAgricultorRoute
   '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
+  '/recuperar-contrasena': typeof RecuperarContrasenaRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/salud-y-bienestar': typeof SaludYBienestarRoute
   '/producto/$handle': typeof ProductoHandleRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/acceso-usuarios': typeof AccesoUsuariosRoute
   '/agricultura-regenerativa': typeof AgriculturaRegenerativaRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/carrito': typeof CarritoRoute
@@ -150,6 +175,8 @@ export interface FileRoutesById {
   '/pequeno-agricultor': typeof PequenoAgricultorRoute
   '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
+  '/recuperar-contrasena': typeof RecuperarContrasenaRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/salud-y-bienestar': typeof SaludYBienestarRoute
   '/producto/$handle': typeof ProductoHandleRoute
 }
@@ -157,6 +184,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/acceso-usuarios'
     | '/agricultura-regenerativa'
     | '/aviso-legal'
     | '/carrito'
@@ -169,11 +197,14 @@ export interface FileRouteTypes {
     | '/pequeno-agricultor'
     | '/privacidad'
     | '/productos'
+    | '/recuperar-contrasena'
+    | '/reset-password'
     | '/salud-y-bienestar'
     | '/producto/$handle'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/acceso-usuarios'
     | '/agricultura-regenerativa'
     | '/aviso-legal'
     | '/carrito'
@@ -186,11 +217,14 @@ export interface FileRouteTypes {
     | '/pequeno-agricultor'
     | '/privacidad'
     | '/productos'
+    | '/recuperar-contrasena'
+    | '/reset-password'
     | '/salud-y-bienestar'
     | '/producto/$handle'
   id:
     | '__root__'
     | '/'
+    | '/acceso-usuarios'
     | '/agricultura-regenerativa'
     | '/aviso-legal'
     | '/carrito'
@@ -203,12 +237,15 @@ export interface FileRouteTypes {
     | '/pequeno-agricultor'
     | '/privacidad'
     | '/productos'
+    | '/recuperar-contrasena'
+    | '/reset-password'
     | '/salud-y-bienestar'
     | '/producto/$handle'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AccesoUsuariosRoute: typeof AccesoUsuariosRoute
   AgriculturaRegenerativaRoute: typeof AgriculturaRegenerativaRoute
   AvisoLegalRoute: typeof AvisoLegalRoute
   CarritoRoute: typeof CarritoRoute
@@ -221,6 +258,8 @@ export interface RootRouteChildren {
   PequenoAgricultorRoute: typeof PequenoAgricultorRoute
   PrivacidadRoute: typeof PrivacidadRoute
   ProductosRoute: typeof ProductosRoute
+  RecuperarContrasenaRoute: typeof RecuperarContrasenaRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
   SaludYBienestarRoute: typeof SaludYBienestarRoute
   ProductoHandleRoute: typeof ProductoHandleRoute
 }
@@ -232,6 +271,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/acceso-usuarios': {
+      id: '/acceso-usuarios'
+      path: '/acceso-usuarios'
+      fullPath: '/acceso-usuarios'
+      preLoaderRoute: typeof AccesoUsuariosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/agricultura-regenerativa': {
@@ -318,6 +364,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/recuperar-contrasena': {
+      id: '/recuperar-contrasena'
+      path: '/recuperar-contrasena'
+      fullPath: '/recuperar-contrasena'
+      preLoaderRoute: typeof RecuperarContrasenaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/salud-y-bienestar': {
       id: '/salud-y-bienestar'
       path: '/salud-y-bienestar'
@@ -337,6 +397,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AccesoUsuariosRoute: AccesoUsuariosRoute,
   AgriculturaRegenerativaRoute: AgriculturaRegenerativaRoute,
   AvisoLegalRoute: AvisoLegalRoute,
   CarritoRoute: CarritoRoute,
@@ -349,6 +410,8 @@ const rootRouteChildren: RootRouteChildren = {
   PequenoAgricultorRoute: PequenoAgricultorRoute,
   PrivacidadRoute: PrivacidadRoute,
   ProductosRoute: ProductosRoute,
+  RecuperarContrasenaRoute: RecuperarContrasenaRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
   SaludYBienestarRoute: SaludYBienestarRoute,
   ProductoHandleRoute: ProductoHandleRoute,
 }

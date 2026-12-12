@@ -10,6 +10,7 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
+import {CustomerAuth} from "@/components/customer-auth";
 import { SiteHeader, SiteFooter } from "@/components/site-shell";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -129,9 +130,9 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <SiteHeader />
       <Outlet />
       <SiteFooter /> breaks all child routes. */}
-      <SiteHeader />
+      <CustomerAuth><SiteHeader />
       <Outlet />
-      <SiteFooter />
+      <SiteFooter /></CustomerAuth>
     </QueryClientProvider>
   );
 }
