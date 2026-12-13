@@ -1,8 +1,9 @@
 # VERDELIA — trabajo actual
 
-- [x] Desconectar Shopify sin borrar su tienda y retirar carrito y pagos online de la web.
+- [x] Desconectar Shopify sin borrar su tienda y retirar pagos online de la web.
 - [x] Conservar catálogo, formatos, precios e imágenes sin peso.
-- [ ] Comprobar que comprar abre WhatsApp al 670 391 287 con producto, formato y precio elegidos.
+- [x] Cambiar los botones a Comprar, abrir el carrito y mostrarlo en la cabecera.
+- [x] Comprobar cantidades, importes y finalización del carrito por WhatsApp al 670 391 287, sin enviar mensajes.
 - [x] Dejar solo Privacidad, Acceso usuarios y Contacto en el pie de página.
 - [x] Incorporar el documento de privacidad y describir los servicios y estadísticas reales del sitio.
 - [x] Confirmar denominación social y CIF: VERDALIA S.L., B42908236.

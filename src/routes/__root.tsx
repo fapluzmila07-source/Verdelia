@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import {CustomerAuth} from "@/components/customer-auth";
+import {ShoppingCart} from "@/components/shopping-cart";
 import { SiteHeader, SiteFooter } from "@/components/site-shell";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -130,9 +131,9 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <SiteHeader />
       <Outlet />
       <SiteFooter /> breaks all child routes. */}
-      <CustomerAuth><SiteHeader />
+      <CustomerAuth><ShoppingCart><SiteHeader />
       <Outlet />
-      <SiteFooter /></CustomerAuth>
+      <SiteFooter /></ShoppingCart></CustomerAuth>
     </QueryClientProvider>
   );
 }

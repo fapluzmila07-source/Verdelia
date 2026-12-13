@@ -36,3 +36,5 @@ use the editor.
 
 - CustomerAuth owns the single root auth subscription; customer profile reads and updates use the existing owner-only profiles policies, never editable metadata for roles.
 - Customer registration uses real email credentials with confirmation and optional display_name; never auto-confirm or grant admin roles during public signup.
+
+- ShoppingCart owns temporary in-memory cart state at the root so navigation shares selections without storing personal data. Cart calculations and manual WhatsApp order serialization live in src/lib/cart.ts; never create Shopify carts or take online payments.
