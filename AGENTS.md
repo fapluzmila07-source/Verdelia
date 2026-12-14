@@ -38,3 +38,5 @@ use the editor.
 - Customer registration uses real email credentials with confirmation and optional display_name; never auto-confirm or grant admin roles during public signup.
 
 - ShoppingCart owns temporary in-memory cart state at the root so navigation shares selections without storing personal data. Cart calculations and manual WhatsApp order serialization live in src/lib/cart.ts; never create Shopify carts or take online payments.
+
+- Contact submissions use the shared contactMessageSchema for browser and server validation; submitContactMessage stores them in private contact_messages and notifies the project owner idempotently, never exposing public reads or visitor data in logs.
